@@ -93,6 +93,7 @@ cc_args(
     }) + [
         "-headerpad_max_install_names",
         "-Wl,-no_warn_duplicate_libraries",
+        "-Wl,-adhoc_codesign",
     ],
 )
 
