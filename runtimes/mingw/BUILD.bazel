@@ -476,7 +476,7 @@ bzl_library(
     name = "import_libs",
     srcs = ["import_libs.bzl"],
     visibility = ["//visibility:public"],
-    deps = ["@bazel_lib//lib:run_binary"],
+    deps = ["@bazel_skylib//lib:shell"],
 )
 
 bzl_library(
